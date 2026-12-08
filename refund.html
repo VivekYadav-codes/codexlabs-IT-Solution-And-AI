@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Codexa Labs | Refund</title>
+<link rel="icon" href="logo.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">
+<img src="logo.jpg" alt="Codexa Labs logo">
+<span>Codexa <span>Labs</span>
+</span>
+</a>
+<div class="menu">
+<div class="top">
+<a class="work" href="contact.html">Work With Us</a>
+<a href="contact.html">Contact Us</a>
+</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="products.html">Products</a>
+<a href="about.html">About</a>
+<a href="blog.html">Blog</a>
+<a href="contact.html">Contact</a>
+</nav>
+</div>
+</header>
+<section>
+<h2>Refund Policy</h2>
+<h3>1. Overview</h3>
+<p>We want you to be happy with our work. This policy explains when refunds are available for Nexurax services and products. Please also read our Terms & Conditions.
+
+</p>
+<br>
+<h3>2. Website, app and custom software projects</h3>
+<p><li>Before work starts: if you cancel before any work has begun, the advance payment is refunded, less any third-party costs already paid on your behalf</li>
+<li>After work starts: the advance covers planning and work already done and is non-refundable once work has begun.</li>
+<li>If we are unable to deliver the agreed scope, we will refund the portion of fees for work not delivered.</li>
+</p>
+<br>
+<h3>3. Ready-made software products and licences</h3>
+<p>Because software is delivered digitally, fees for ready-made products such as billing, HRMS or cash management software are generally non-refundable once the software has been delivered or activated. If the product has a material defect that we cannot fix within a reasonable time, you may request a refund of the licence fee.
+
+</p>
+<br>
+<h3>4. Services that are not refundable</h3>
+<p><li>Domain registration, hosting, SSL, paid plugins and other third-party charges.</li>
+<li>SMS, WhatsApp or messaging credits and advertising spend.</li>
+<li>SEO and digital marketing fees for work already performed, since results cannot be guaranteed.</li>
+<li>Monthly maintenance or support fees for periods already used.</li></p>
+<br>
+<h3>5. How to request a refund</h3>
+<p>Email codexinfolab@gmail.com within 7 days of the payment or delivery in question, with your name, project or invoice details and the reason for the request. We review each request fairly and reply within 3 business days.</p>
+<br>
+<h3>6. Processing time</h3>
+<p>Approved refunds are returned to the original payment method within 7 to 10 business days, depending on your bank or payment provider.</p>
+<br>
+<h3>7. Changes to this policy</h3>
+<p>We may update this Refund Policy from time to time. The version in force on the date of your order applies to that order.</p>
+<br>
+<h3>8. Contact</h3>
+<p>For refund questions, contact us using the details below.</p>
+</section>
+<footer>
+<div class="cols">
+<div>
+<h4>Codexa Labs</h4>
+<p>A software studio in Kandivali West, Mumbai, making websites, apps and automation for businesses.</p>
+</div>
+<div>
+<h4>Explore</h4>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="products.html">Products</a>
+<a href="about.html">About</a>
+<a href="blog.html">Blog</a>
+<a href="contact.html">Contact</a>
+</div>
+<div>
+<h4>Contact</h4>
+<a data-tel>
+</a>
+<a data-mail>
+</a>
+<a href="https://www.instagram.com/">Instagram</a>
+</div>
+</div>
+<div class="legal">
+<span>© Codexa Labs. All rights reserved.</span>
+<span>
+<a href="privacy.html">Privacy</a>
+<a href="terms.html">Terms</a>
+<a href="disclaimer.html">Disclaimer</a>
+<a href="refund.html">Refund Policy</a>
+</span>
+</div>
+</footer>
+<a class="btn wa" data-chat>Chat on WhatsApp</a>
+<script>
+// CHANGE YOUR DETAILS HERE
+const PHONE="910000000000", EMAIL="info@example.com", ADDRESS="Near Satyam Medical, Avilaak Nagar, Lalji Pada, Kandivali West, Mumbai";
+const wa=t=>"https://wa.me/"+PHONE+"?text="+encodeURIComponent(t);
+const all=(s,h,t)=>document.querySelectorAll(s).forEach(a=>{a.href=h;if(t)a.textContent=t});
+all("[data-wa]",wa("Hello Codexa Labs"),"+"+PHONE);all("[data-chat]",wa("Hello Codexa Labs"));all("[data-tel]","tel:+"+PHONE,"+"+PHONE);
+all("[data-mail]","mailto:"+EMAIL,EMAIL);all("[data-map]","https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(ADDRESS),ADDRESS);
+const M=document.getElementById("map");if(M)M.src="https://www.google.com/maps?output=embed&q="+encodeURIComponent("Lalji Pada, Kandivali West, Mumbai 400067");
+const F=document.getElementById("f");if(F)F.onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);location.href=wa(`Name: ${d.get("n")}\nPhone: ${d.get("p")}\nEmail: ${d.get("e")}\nService: ${d.get("s")}\nProject: ${d.get("m")}`)};
+</script>
+</body>
+</html>

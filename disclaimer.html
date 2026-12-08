@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Codexa Labs | Disclaimer</title>
+<link rel="icon" href="logo.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">
+<img src="logo.jpg" alt="Codexa Labs logo">
+<span>Codexa <span>Labs</span>
+</span>
+</a>
+<div class="menu">
+<div class="top">
+<a class="work" href="contact.html">Work With Us</a>
+<a href="contact.html">Contact Us</a>
+</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="products.html">Products</a>
+<a href="about.html">About</a>
+<a href="blog.html">Blog</a>
+<a href="contact.html">Contact</a>
+</nav>
+</div>
+</header>
+<section>
+<h2>Disclaimer</h2>
+</section>
+<section>
+    <h3>
+        1. General information
+    </h3>
+    <p>
+        The information on www.nexurax.in is provided for general purposes about Nexurax and its services. We try to keep it accurate and current, but we make no guarantee that it is complete, correct or up to date.
+    </p>
+</section>
+<section>
+    <h3>
+        2. No professional advice
+    </h3>
+    <p>
+        Our software, such as billing, GST and payroll tools, helps you manage business records and workflows. It is not legal, tax, accounting or financial advice. You remain responsible for your own tax, GST, labour and statutory compliance, and should consult a qualified professional such as a chartered accountant where needed.
+    </p>
+</section>
+<section>
+    <h3>
+        3. No guarantee of results
+    </h3>
+    <p>
+        Outcomes such as search rankings, website traffic, leads, sales or revenue depend on many factors outside our control. We do not guarantee any specific results from our websites, apps, SEO or marketing services.
+    </p>
+</section>
+<section>
+   <h3>4. Product and project descriptions</h3>
+   <p>Descriptions of products and projects on our website may change as they develop. Features, availability and pricing are confirmed in your quote or agreement, not by website text alone.</p>
+</section>
+<section>
+    <h3>
+        5. Third-party names and links
+    </h3>
+    <p>
+        IndiaMART, WhatsApp, Google and other third-party names and marks belong to their respective owners. Nexurax is not affiliated with or endorsed by them unless stated. Links to external sites are provided for convenience, and we are not responsible for their content or practices.
+    </p>
+</section>
+<section>
+    <h3>
+        6. Limitation of liability
+    </h3>
+    <p>
+        To the extent permitted by law, Nexurax is not liable for any loss or damage arising from the use of this website or reliance on its content. Use of the website is at your own risk.
+    </p>
+</section>
+<section>
+    <h3>7. Contact</h3>
+    <p>If you notice an error or have a question about this Disclaimer, contact us using the details below.  </p>
+    <p>codexlabs – satyam Medical, kandivali West, Maharashtra 400067, India
+
+Email: codexinfolab@gmail.com
+
+Phone / WhatsApp: +91 9648220882</p>
+</section>
+<footer>
+<div class="cols">
+<div>
+<h4>Codexa Labs</h4>
+<p>A software studio in Kandivali West, Mumbai, making websites, apps and automation for businesses.</p>
+</div>
+<div>
+<h4>Explore</h4>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="products.html">Products</a>
+<a href="about.html">About</a>
+<a href="blog.html">Blog</a>
+<a href="contact.html">Contact</a>
+</div>
+<div>
+<h4>Contact</h4>
+<a data-tel>
+</a>
+<a data-mail>
+</a>
+<a href="https://www.instagram.com/">Instagram</a>
+</div>
+</div>
+<div class="legal">
+<span>© Codexa Labs. All rights reserved.</span>
+<span>
+<a href="privacy.html">Privacy</a>
+<a href="terms.html">Terms</a>
+<a href="disclaimer.html">Disclaimer</a>
+<a href="refund.html">Refund Policy</a>
+</span>
+</div>
+</footer>
+<a class="btn wa" data-chat>Chat on WhatsApp</a>
+<script>
+// CHANGE YOUR DETAILS HERE
+const PHONE="910000000000", EMAIL="info@example.com", ADDRESS="Near Satyam Medical, Avilaak Nagar, Lalji Pada, Kandivali West, Mumbai";
+const wa=t=>"https://wa.me/"+PHONE+"?text="+encodeURIComponent(t);
+const all=(s,h,t)=>document.querySelectorAll(s).forEach(a=>{a.href=h;if(t)a.textContent=t});
+all("[data-wa]",wa("Hello Codexa Labs"),"+"+PHONE);all("[data-chat]",wa("Hello Codexa Labs"));all("[data-tel]","tel:+"+PHONE,"+"+PHONE);
+all("[data-mail]","mailto:"+EMAIL,EMAIL);all("[data-map]","https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(ADDRESS),ADDRESS);
+const M=document.getElementById("map");if(M)M.src="https://www.google.com/maps?output=embed&q="+encodeURIComponent("Lalji Pada, Kandivali West, Mumbai 400067");
+const F=document.getElementById("f");if(F)F.onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);location.href=wa(`Name: ${d.get("n")}\nPhone: ${d.get("p")}\nEmail: ${d.get("e")}\nService: ${d.get("s")}\nProject: ${d.get("m")}`)};
+</script>
+</body>
+</html>

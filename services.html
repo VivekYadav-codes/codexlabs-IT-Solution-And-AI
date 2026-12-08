@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Codexa Labs | Services</title>
+<link rel="icon" href="logo.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="brand" href="index.html">
+<img src="logo.jpg" alt="Codexa Labs logo">
+<span>Codexa <span>Labs</span>
+</span>
+</a>
+<div class="menu">
+<div class="top">
+<a class="work" href="contact.html">Work With Us</a>
+<a href="contact.html">Contact Us</a>
+</div>
+<nav>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="products.html">Products</a>
+<a href="about.html">About</a>
+<a href="blog.html">Blog</a>
+<a href="contact.html">Contact</a>
+</nav>
+</div>
+</header>
+<section id="services">
+<h2>Services</h2>
+<div class="grid">
+<article>
+<h3>Web development</h3>
+<p>Business websites and online stores that load fast and work on every phone.</p>
+<a href="contact.html"><button>Enquire now</button></a>
+</article>
+<article>
+<h3>App development</h3>
+<p>Android and iOS apps for your customers and your team.</p>
+<a href="contact.html"><button>Enquire now</button></a>
+</article>
+<article>
+<h3>AI chatbots and automation</h3>
+<p>Chatbots that answer questions and workflows that remove repeat work.</p>
+<a href="contact.html"><button>Enquire now</button></a>
+</article>
+<article>
+<h3>Custom software solutions</h3>
+<p>Software shaped around the way your business already runs.</p>
+<a href="contact.html"><button>Enquire now</button></a>
+</article>
+<article>
+<h3>SEO and digital marketing</h3>
+<p>Help customers find you on Google and social media.</p>
+<a href="contact.html"><button>Enquire now</button></a>
+</article>
+</div>
+</section>
+<section>
+<h2>Common questions</h2>
+<details class="faq">
+<summary>What does Codexa Labs build?</summary>
+<p>Websites, mobile apps, AI chatbots, automation and custom business software.</p>
+</details>
+<details class="faq">
+<summary>Where are you located?</summary>
+<p>Lalji Pada, Kandivali West, Mumbai.</p>
+</details>
+<details class="faq">
+<summary>How do I get a quote?</summary>
+<p>Send the enquiry form on our Contact page and tell us what you need.</p>
+</details>
+</section>
+<section style="text-align:center">
+<h2>Have an idea? Let’s build it.</h2>
+<a class="btn" href="contact.html">Talk to Codexa Labs</a>
+</section>
+<footer>
+<div class="cols">
+<div>
+<h4>Codexa Labs</h4>
+<p>A software studio in Kandivali West, Mumbai, making websites, apps and automation for businesses.</p>
+</div>
+<div>
+<h4>Explore</h4>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="products.html">Products</a>
+<a href="about.html">About</a>
+<a href="blog.html">Blog</a>
+<a href="contact.html">Contact</a>
+</div>
+<div>
+<h4>Contact</h4>
+<a data-tel>
+</a>
+<a data-mail>
+</a>
+<a href="https://www.instagram.com/">Instagram</a>
+</div>
+</div>
+<div class="legal">
+<span>© Codexa Labs. All rights reserved.</span>
+<span>
+<a href="privacy.html">Privacy</a>
+<a href="terms.html">Terms</a>
+<a href="disclaimer.html">Disclaimer</a>
+<a href="refund.html">Refund Policy</a>
+</span>
+</div>
+</footer>
+<a class="btn wa" data-chat>Chat on WhatsApp</a>
+<script>
+// CHANGE YOUR DETAILS HERE
+const PHONE="910000000000", EMAIL="info@example.com", ADDRESS="Near Satyam Medical, Avilaak Nagar, Lalji Pada, Kandivali West, Mumbai";
+const wa=t=>"https://wa.me/"+PHONE+"?text="+encodeURIComponent(t);
+const all=(s,h,t)=>document.querySelectorAll(s).forEach(a=>{a.href=h;if(t)a.textContent=t});
+all("[data-wa]",wa("Hello Codexa Labs"),"+"+PHONE);all("[data-chat]",wa("Hello Codexa Labs"));all("[data-tel]","tel:+"+PHONE,"+"+PHONE);
+all("[data-mail]","mailto:"+EMAIL,EMAIL);all("[data-map]","https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(ADDRESS),ADDRESS);
+const M=document.getElementById("map");if(M)M.src="https://www.google.com/maps?output=embed&q="+encodeURIComponent("Lalji Pada, Kandivali West, Mumbai 400067");
+const F=document.getElementById("f");if(F)F.onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);location.href=wa(`Name: ${d.get("n")}\nPhone: ${d.get("p")}\nEmail: ${d.get("e")}\nService: ${d.get("s")}\nProject: ${d.get("m")}`)};
+</script>
+</body>
+</html>
